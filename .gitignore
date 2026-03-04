@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.env/
+
+# Local data not for version control
+audio/
+cache/previews/
+cache/waveforms/
+embeddings/*.npy
+embeddings/*.pkl
+models/
+
+# Exports (regeneratable)
+export/playlists/*.m3u
+export/playlists/*.csv
+export/reports/*.html
+export/reports/*.csv
+
+# OS cruft
+.DS_Store
+Thumbs.db
